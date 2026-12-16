@@ -1,11 +1,11 @@
 # Bonus: Publisher–Subscriber với RabbitMQ
 
 **Sinh viên:** Nguyễn Thành Trung  
-**Công nghệ:** Python 3.12, `pika`, RabbitMQ (`rabbitmq:4-management` trên Docker)
+**Công nghệ:** Python 3.12, `pika`, RabbitMQ
 
 ---
 
-## 1. Cấu trúc chương trình (Slide 9)
+## 1. Cấu trúc chương trình
 
 - `dang_ky.py` (**Đăng ký** — Publisher): gửi thông báo đăng ký môn học (`message_id`, `student_id`, `course_id`, `credits`) lên fanout exchange `dang_ky_exchange`; lưu lịch sử vào `sent_messages.json` để có thể gửi lại thông báo cũ (`--resend`).
 - `email_service.py` (**Email** — Subscriber): nhận thông báo và in `"Đã gửi email cho SV..."`.
@@ -36,7 +36,7 @@
 
 ---
 
-## 3. Trả lời 5 câu hỏi & Ảnh chụp bằng chứng (Slide 10)
+## 3. Trả lời 5 câu hỏi & Ảnh chụp bằng chứng
 
 ### Câu 1: Đăng ký 1 môn: Email, Học phí, Thời khóa biểu có đều nhận được thông báo không?
 
